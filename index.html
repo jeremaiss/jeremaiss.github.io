@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Jeremias Evrard portfolio</title>
-<meta name="claude:search" content="Minimalist personal portfolio of a video editor, photographer and content creator. A looping two-clip video sequence on the home screen, black and white film photography of the sea and streets with a zoomable viewer, promotional reels for a stage play and a conceptual video piece. Dark background, narrow type and lots of empty space, gallery style.">
+<meta name="description" content="Portfolio of Jeremias A. Evrard, video editor, photographer and content creator.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -60,7 +60,7 @@ header .hv.on{opacity:1}
     <p>Video editor, photographer and content creator.</p>
     <p>Video editing, social media content and film photography.</p>
   </div>
-  <div class="hvw"><video class="hv on" src="videos/inicio1.mp4" poster="videos/hero.jpg" autoplay muted playsinline preload="auto" aria-label="Sunset on a beach, a boat heads out to sea among swimmers"></video><video class="hv" src="videos/inicio2.mp4" poster="videos/hero3.jpg" muted playsinline preload="none" aria-label="Three people sitting on a pier by a lake, with mountains in the background"></video><div class="bars"><button aria-label="Play video 1"><i></i></button><button aria-label="Play video 2"><i></i></button></div><button id="snd" aria-label="Turn sound on" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h4l5-4v14l-5-4H4z"/><g id="snd-off"><path d="M17 9l5 6M22 9l-5 6"/></g><g id="snd-on" style="display:none"><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></g></svg></button></div>
+  <div class="hvw"><video class="hv on" src="inicio1.mp4" poster="hero.jpg" autoplay muted playsinline preload="auto" aria-label="Sunset on a beach, a boat heads out to sea among swimmers"></video><video class="hv" src="inicio2.mp4" poster="hero3.jpg" muted playsinline preload="none" aria-label="Three people sitting on a pier by a lake, with mountains in the background"></video><div class="bars"><button aria-label="Play video 1"><i></i></button><button aria-label="Play video 2"><i></i></button></div><button id="snd" aria-label="Turn sound on" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h4l5-4v14l-5-4H4z"/><g id="snd-off"><path d="M17 9l5 6M22 9l-5 6"/></g><g id="snd-on" style="display:none"><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></g></svg></button></div>
 </div></header>
 
 <style>
@@ -99,7 +99,7 @@ header .hv.on{opacity:1}
   <p class="proj"><b>“AEROPLANOS”</b><span>Editing of promotional reels for the stage play.</span></p>
   <div class="vids" id="vids"></div>
   <div class="p2">
-    <article class="vid"><div class="frame" style="aspect-ratio:16/9"><video src="videos/distancias.mp4" poster="videos/04p.jpg" controls playsinline preload="metadata"></video></div></article>
+    <article class="vid"><div class="frame" style="aspect-ratio:16/9"><video src="distancias.mp4" poster="04p.jpg" controls playsinline preload="metadata"></video></div></article>
     <div class="proj"><b>“DISTANCIAS”</b><span>Conceptual narrative video piece.</span></div>
   </div>
 </div></section>
@@ -127,8 +127,7 @@ footer{padding-block:32px;color:var(--mut);font-size:13px}
 #lb{overflow:hidden}
 #lb img{max-height:86vh;max-width:100%;width:auto;transform-origin:0 0;transition:transform .25s ease;cursor:zoom-in;touch-action:none;user-select:none;-webkit-user-drag:none}
 #lb img.z{cursor:grab}#lb img.drag{transition:none;cursor:grabbing}
-#lb button{z-index:2;background:rgba(14,14,14,.6);border-radius:22px;padding:0 14px;color:#cfcbc4}
-#lb button{position:absolute;min-width:48px;min-height:48px;background:none;border:0;color:var(--mut);font:inherit;font-size:14px;cursor:pointer}
+#lb button{position:absolute;min-width:48px;min-height:48px;border:0;font:inherit;font-size:14px;cursor:pointer;z-index:2;background:rgba(14,14,14,.6);border-radius:22px;padding:0 14px;color:#cfcbc4}
 #lb button:hover{color:var(--ink)}
 #lbx{top:8px;right:8px;display:grid;place-items:center}#lbp{left:8px;bottom:8px}#lbn{right:8px;bottom:8px}
 </style>
@@ -137,18 +136,18 @@ footer{padding-block:32px;color:var(--mut);font-size:13px}
 <script>
 {
 const fotos=[
- {src:"fotos/02.jpg",c:0,alt:"A swimmer by the pier ladder, the hill backlit by the sun"},
- {src:"fotos/05.jpg",c:1,alt:"Mansard rooftops seen through an open window, a person sitting on a roof"},
- {src:"fotos/06.jpg",c:0,alt:"A hand opens a skylight over the Paris rooftops, the Eiffel Tower behind"},
- {src:"fotos/03.jpg",c:1,alt:"A narrow alley with a bakery sign and a man in the distance"},
- {src:"fotos/04.jpg",c:0,alt:"A narrow street with people walking, a dog and a neighbour leaning out of door 64"},
- {src:"fotos/01.jpg",c:1,alt:"Swimmers in the sea against the light, the water glittering in the sun"},
- {src:"fotos/07.jpg",c:0,alt:"People at a party under beams of light, one in sunglasses and one in a cap"},
- {src:"fotos/08.jpg",c:1,alt:"A couple walks past an optician while an older man rests on a Vespa"}
+ {src:"02.jpg",c:0,alt:"A swimmer by the pier ladder, the hill backlit by the sun"},
+ {src:"05.jpg",c:1,alt:"Mansard rooftops seen through an open window, a person sitting on a roof"},
+ {src:"06.jpg",c:0,alt:"A hand opens a skylight over the Paris rooftops, the Eiffel Tower behind"},
+ {src:"03.jpg",c:1,alt:"A narrow alley with a bakery sign and a man in the distance"},
+ {src:"04.jpg",c:0,alt:"A narrow street with people walking, a dog and a neighbour leaning out of door 64"},
+ {src:"01.jpg",c:1,alt:"Swimmers in the sea against the light, the water glittering in the sun"},
+ {src:"07.jpg",c:0,alt:"People at a party under beams of light, one in sunglasses and one in a cap"},
+ {src:"08.jpg",c:1,alt:"A couple walks past an optician while an older man rests on a Vespa"}
 ];
 const videos=[
- {src:"videos/01.mp4",poster:"videos/01p12.jpg",r:"16/9",f:"Horizontal",m:"16:9 · 1920×1080"},
- {src:"videos/02.mp4",poster:"videos/02p18.jpg",r:"9/16",v:1,f:"Vertical",m:"9:16 · 1080×1920"}
+ {src:"01.mp4",poster:"01p12.jpg",r:"16/9"},
+ {src:"02.mp4",poster:"02p18.jpg",r:"9/16",v:1}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const grid=document.getElementById('grid');
